@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>player</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><button id="nP" class="on">player</button><button id="nM">my songs</button></nav>
+<main id="player" class="cols">
+  <section><h2>now playing</h2><div id="title"></div><div id="artist"></div>
+    <button id="cover" class="art big" aria-label="play or pause"></button>
+    <div id="time"><div id="fill"></div></div><div id="status"></div></section>
+  <section><h2>your next play</h2><div id="next" class="grid"></div><h2>add more based on your library</h2><div id="more" class="grid"></div></section>
+</main>
+<main id="mine" class="cols" hidden>
+  <section><h2 id="head"></h2><div id="list"></div></section>
+  <section><h2>playlists</h2><div id="pls"></div><button id="new" class="link">+ make a new one</button>
+    <input type="text" id="plName" placeholder="playlist name, then enter" hidden></section>
+  <section><h2>import new songs</h2>
+    <label id="drop">drop files here<input type="file" id="files" accept="audio/*,image/*" multiple hidden></label>
+    <label><b>name:</b><input type="text" id="fName"></label>
+    <label><b>artist:</b><input type="text" id="fArtist"></label>
+    <label><b>cover:</b><span class="link" id="coverText">click here to choose the file</span><input type="file" id="fCover" accept="image/*" hidden></label>
+    <p style="margin-top:40px"><button id="add" class="on">add song</button></p><p id="msg" role="status"></p></section>
+</main>
+<div id="menu" hidden></div>
+<input type="file" id="one" hidden>
+<script src="script.js"></script>
+</body>
+</html>
+
